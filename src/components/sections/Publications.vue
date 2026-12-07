@@ -46,25 +46,27 @@
               <strong>{{ t('publications.myRole') }}</strong> {{ pub.myRole }}
             </p>
             <div v-if="pub.impact" class="pub-impact" @click.stop>
-              <div class="pub-impact__metrics">
-                <div>
-                  <b>{{ pub.impact.downloads }}</b>
-                  <span>{{ pub.impact.downloadsLabel }}</span>
+              <div class="pub-impact__top">
+                <div class="pub-impact__metrics">
+                  <div>
+                    <b>{{ pub.impact.downloads }}</b>
+                    <span>{{ pub.impact.downloadsLabel }}</span>
+                  </div>
+                  <div>
+                    <b>{{ pub.impact.users }}</b>
+                    <span>{{ pub.impact.usersLabel }}</span>
+                  </div>
                 </div>
-                <div>
-                  <b>{{ pub.impact.users }}</b>
-                  <span>{{ pub.impact.usersLabel }}</span>
+                <div class="pub-impact__meta">
+                  <a :href="pub.impact.href" target="_blank" rel="noopener noreferrer">
+                    {{ t('publications.impact.usage') }} <span aria-hidden="true">↗</span>
+                  </a>
+                  <span class="pub-impact__note">{{ pub.impact.note }}</span>
                 </div>
               </div>
               <p class="pub-impact__teams">
                 <span>{{ t('publications.impact.usedBy') }}</span> {{ pub.impact.teams }}
               </p>
-              <div class="pub-impact__foot">
-                <a :href="pub.impact.href" target="_blank" rel="noopener noreferrer">
-                  {{ t('publications.impact.usage') }} <span aria-hidden="true">↗</span>
-                </a>
-                <span class="pub-impact__note">{{ pub.impact.note }}</span>
-              </div>
             </div>
             <div class="pub-tags">
               <span v-for="tag in pub.tags" :key="tag" class="keyword-tag">{{ tag }}</span>
@@ -532,6 +534,14 @@ watch(publications, (newPubs) => {
   background: var(--surface);
 }
 
+.pub-impact__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.6rem 1.2rem;
+  flex-wrap: wrap;
+}
+
 .pub-impact__metrics {
   display: flex;
   flex-wrap: wrap;
@@ -570,22 +580,23 @@ watch(publications, (newPubs) => {
   font-weight: 600;
 }
 
-.pub-impact__foot {
+.pub-impact__meta {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  justify-content: space-between;
-  gap: 0.25rem 0.8rem;
-  margin-top: 0.45rem;
+  justify-content: flex-end;
+  gap: 0.2rem 0.7rem;
+  margin-left: auto;
 }
 
-.pub-impact__foot a {
+.pub-impact__meta a {
   color: var(--accent);
   font-size: 0.72rem;
   text-decoration: none;
+  white-space: nowrap;
 }
 
-.pub-impact__foot a:hover {
+.pub-impact__meta a:hover {
   text-decoration: underline;
 }
 
