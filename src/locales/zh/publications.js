@@ -3,6 +3,16 @@ export default {
     'robotics': '机器人',
     'vlm': '视觉-语言模型'
   },
+  'roles': {
+    'first-lead': '第一作者 · 项目负责人',
+    'cofirst-lead': '共同第一作者（第一）· 项目负责人',
+    'first': '第一作者',
+    'cofirst-second': '共同第一作者（第二）',
+    'second': '第二作者'
+  },
+  'authors': '位作者',
+  'myRole': '我的贡献',
+  'note': '作者顺序以正式论文为准；* 表示共同第一作者。',
   'title': '发表论文',
   'buttons': {
     'project': '项目主页',
@@ -23,6 +33,9 @@ export default {
     {
       title: 'HumanCOIN: A 12,500-Hour Dataset for Human Intent in Egocentric Manipulation',
       date: '2026年11月',
+      role: 'first-lead',
+      teamSize: 51,
+      myRole: '第一作者与项目负责人，负责项目整体推进。',
       category: 'robotics',
       image: new URL('../../assets/publications/humancoin.png', import.meta.url).href,
       description: '由 <span class="highlight-red">30 家高校、科研机构与企业</span> 联合构建的 <span class="highlight-red">12,500 小时</span> 第一人称操作数据集，以 <span class="highlight-red">10,000 小时</span> 眼动、<span class="highlight-red">2,000 小时</span> 表面肌电与 <span class="highlight-red">500 小时</span> 脑电三层嵌套信号，让动作背后的人类意图变得可观测，覆盖 <span class="highlight-red">38 个场景类别</span>',
@@ -69,6 +82,9 @@ export default {
     {
       title: 'RoboCOIN: An Open-Sourced Bimanual Robotic Data Collection for Integrated Manipulation',
       date: '2025年11月',
+      role: 'cofirst-lead',
+      teamSize: 84,
+      myRole: '共同第一作者（排序第一）与项目负责人，负责项目整体推进。',
       category: 'robotics',
       image: new URL('../../assets/publications/robocoin.png', import.meta.url).href,
       description: '开源大规模双手操作机器人数据集，包含 <span class="highlight-red">15 个机器人平台</span> 与 <span class="highlight-red">18 万+ 演示数据</span>，联合 <span class="highlight-red">20 家机构</span> 共同构建；已被 <span class="highlight-red">360+</span> 家机构使用，发布的数据集累计下载量超 <span class="highlight-red">1 亿</span> 次，并作为<span class="highlight-red">阿里 Qwen-RobotManip</span>、<span class="highlight-red">达摩院 RynnValue</span>、<span class="highlight-red">阿里云 PAIWorld</span>、<span class="highlight-red">北大 LDA-1B</span> 等模型的训练集',
@@ -117,6 +133,9 @@ export default {
     {
       title: '<span class="highlight-red">[ICLR 2026]</span> Policy Contrastive Decoding for Robotic Foundation Models',
       date: '2025年9月',
+      role: 'first',
+      teamSize: 7,
+      myRole: '第一作者（与 Xu Luo 共同第一），负责 motivation、方法、实验与图表。',
       category: 'robotics',
       image: new URL('../../assets/publications/pcd.png', import.meta.url).href,
       description: '适用于多种视觉-语言-动作模型的通用框架，无需训练即可实现 <span class="highlight-red">+8%~41%</span> 性能提升',
@@ -168,6 +187,9 @@ export default {
     {
       title: '<span class="highlight-red">[ICRA 2026]</span> InSpire: Vision-Language-Action Models with Intrinsic Spatial Reasoning',
       date: '2025年9月',
+      role: 'cofirst-second',
+      teamSize: 7,
+      myRole: '共同第一作者（排序第二），负责 motivation、方法、实验与图表。',
       category: 'robotics',
       image: new URL('../../assets/publications/inspire.png', import.meta.url).href,
       description: '降低视觉-语言-动作模型的伪相关，在已见任务提升 <span class="highlight-red">+6.2%</span>，未见任务提升 <span class="highlight-red">+10%</span>',
@@ -218,6 +240,9 @@ export default {
     {
       title: '<span class="highlight-red">[CVPR 2025]</span> Skip Tuning: Pre-trained Vision-Language Models are Effective and Efficient Adapters Themselves',
       date: '2024年12月',
+      role: 'first',
+      teamSize: 6,
+      myRole: '第一作者，负责 motivation、方法、实验与图表。',
       category: 'vlm',
       image: new URL('../../assets/publications/skiptuning.png', import.meta.url).href,
       description: '无参数自适应方法，精度提升 <span class="highlight-red">+1.04%</span>，速度提升 <span class="highlight-red">15倍</span>，内存效率提升 <span class="highlight-red">6.4倍</span>',
@@ -266,6 +291,9 @@ export default {
     {
       title: '<span class="highlight-red">[IJCV 2026]</span> A Closer Look at Conditional Prompt Tuning for Vision-Language Models',
       date: '2024年8月',
+      role: 'second',
+      teamSize: 6,
+      myRole: '第二作者，负责方法、实验与图表。',
       category: 'vlm',
       image: new URL('../../assets/publications/capt.png', import.meta.url).href,
       description: '揭示现有条件提示微调的核心问题，相对 SOTA 提升精度 <span class="highlight-red">3.49%</span>',
@@ -311,6 +339,9 @@ export default {
     {
       title: '<span class="highlight-red">[CVPR 2024]</span> Decoupled Prompt Tuning',
       date: '2023年11月',
+      role: 'cofirst-second',
+      teamSize: 5,
+      myRole: '共同第一作者（排序第二），负责 motivation、方法、实验与图表。',
       category: 'vlm',
       image: new URL('../../assets/publications/dept.png', import.meta.url).href,
       description: '即插即用，在各类提示微调基线上稳定带来 <span class="highlight-red">+0.67%~2.65%</span> 提升',

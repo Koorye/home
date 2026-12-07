@@ -1,6 +1,7 @@
 <template>
   <section id="publications" class="section">
     <h2>{{ t('publications.title') }}</h2>
+    <p class="publications-note">{{ t('publications.note') }}</p>
     <div class="publication-list">
       <div 
         v-for="(pub, index) in publications" 
@@ -25,12 +26,20 @@
           <span class="pub-date">{{ pub.date }}</span>
         </div>
 
+        <div v-if="pub.role" class="pub-roleline">
+          <span class="pub-role">{{ roleLabel(pub) }}</span>
+          <span v-if="pub.teamSize" class="pub-team">{{ pub.teamSize }} {{ t('publications.authors') }}</span>
+        </div>
+
         <div class="pub-body">
           <div class="publication-image">
             <img :src="pub.image" :alt="stripHtml(pub.title)" loading="lazy" decoding="async" />
           </div>
           <div class="publication-content">
             <p v-html="pub.description"></p>
+            <p v-if="pub.myRole" class="pub-myrole">
+              <strong>{{ t('publications.myRole') }}</strong> {{ pub.myRole }}
+            </p>
             <div class="pub-tags">
               <span v-for="tag in pub.tags" :key="tag" class="keyword-tag">{{ tag }}</span>
             </div>
@@ -238,6 +247,7 @@ const togglePublication = async (index) => {
 
 const stripHtml = (html) => String(html).replace(/<[^>]*>/g, '');
 const pubTypeLabel = (pub) => t(`publications.types.${pub.category === 'vlm' ? 'vlm' : 'robotics'}`);
+const roleLabel = (pub) => t(`publications.roles.${pub.role}`);
 const getArxivId = (pub) => pub?.links?.arxiv?.split('/').pop() || '';
 const getBibtex = (pub) => bibtexEntries[getArxivId(pub)] || '';
 
@@ -421,6 +431,59 @@ watch(publications, (newPubs) => {
   letter-spacing: 0.04em;
   white-space: nowrap;
   flex-shrink: 0;
+}
+
+.publications-note {
+  margin: -0.35rem 0 1.1rem;
+  color: var(--ink-mute);
+  font-size: 0.78rem;
+  line-height: 1.55;
+}
+
+.pub-roleline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.pub-role {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.14rem 0.46rem;
+  border-radius: 2px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-family: var(--ff-mono);
+  font-size: 0.64rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+}
+
+.pub-team {
+  color: var(--ink-mute);
+  font-family: var(--ff-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.04em;
+}
+
+.pub-team::before {
+  content: '·';
+  margin-right: 0.45rem;
+  color: var(--line-strong);
+}
+
+.publication-content .pub-myrole {
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+  line-height: 1.65;
+}
+
+.pub-myrole strong {
+  color: var(--ink);
+  font-weight: 600;
 }
 
 .pub-body {

@@ -3,6 +3,16 @@ export default {
     'robotics': 'Robotics',
     'vlm': 'Vision-Language Model'
   },
+  'roles': {
+    'first-lead': 'First author · Project lead',
+    'cofirst-lead': 'Co-first author (1st) · Project lead',
+    'first': 'First author',
+    'cofirst-second': 'Co-first author (2nd)',
+    'second': 'Second author'
+  },
+  'authors': 'authors',
+  'myRole': 'My role',
+  'note': 'Official author order follows the published papers; * marks equal contribution.',
   'title': 'Publications',
   'buttons': {
     'project': 'Project',
@@ -23,6 +33,9 @@ export default {
     {
       title: 'HumanCOIN: A 12,500-Hour Dataset for Human Intent in Egocentric Manipulation',
       date: 'Nov. 2026',
+      role: 'first-lead',
+      teamSize: 51,
+      myRole: 'First author and project lead; led the project end to end.',
       category: 'robotics',
       image: new URL('../../assets/publications/humancoin.png', import.meta.url).href,
       description: 'Built by <span class="highlight-red">30 universities, research institutes, and companies</span>, this <span class="highlight-red">12,500-hour</span> egocentric manipulation dataset records three nested tiers of human intent — <span class="highlight-red">10,000 h</span> gaze, <span class="highlight-red">2,000 h</span> surface EMG, and <span class="highlight-red">500 h</span> EEG — across <span class="highlight-red">38 scene classes</span>',
@@ -69,6 +82,9 @@ export default {
     {
       title: 'RoboCOIN: An Open-Sourced Bimanual Robotic Data Collection for Integrated Manipulation',
       date: 'Nov. 2025',
+      role: 'cofirst-lead',
+      teamSize: 84,
+      myRole: 'Co-first author (first in order) and project lead; led the project end to end.',
       category: 'robotics',
       image: new URL('../../assets/publications/robocoin.png', import.meta.url).href,
       description: 'Open-sourced large-scale bimanual robotic dataset with <span class="highlight-red">15 robotic platforms</span> and <span class="highlight-red">180K+ demonstrations</span>, built with <span class="highlight-red">20 institutions</span>; used by <span class="highlight-red">360+</span> institutions, with over <span class="highlight-red">100,000,000</span> cumulative downloads across our released datasets, serving as training data for models such as <span class="highlight-red">Alibaba Qwen-RobotManip</span>, <span class="highlight-red">DAMO RynnValue</span>, <span class="highlight-red">Alibaba Cloud PAIWorld</span>, and <span class="highlight-red">PKU LDA-1B</span>',
@@ -117,6 +133,9 @@ export default {
     {
       title: '<span class="highlight-red">[ICLR 2026]</span> Policy Contrastive Decoding for Robotic Foundation Models',
       date: 'Sep. 2025',
+      role: 'first',
+      teamSize: 7,
+      myRole: 'First author (co-first with Xu Luo); led motivation, method, experiments, and figures.',
       category: 'robotics',
       image: new URL('../../assets/publications/pcd.png', import.meta.url).href,
       description: 'Universal framework for multiple VLA architectures, achieving <span class="highlight-red">+8%~41%</span> improvement without training',
@@ -168,6 +187,9 @@ export default {
     {
       title: '<span class="highlight-red">[ICRA 2026]</span> InSpire: Vision-Language-Action Models with Intrinsic Spatial Reasoning',
       date: 'Sep. 2025',
+      role: 'cofirst-second',
+      teamSize: 7,
+      myRole: 'Co-first author (second in order); led motivation, method, experiments, and figures.',
       category: 'robotics',
       image: new URL('../../assets/publications/inspire.png', import.meta.url).href,
       description: 'Reducing spurious correlations in VLAs, boosting performance on <span class="highlight-red">seen (+6.2%)</span> and <span class="highlight-red">unseen (+10%)</span> tasks',
@@ -218,6 +240,9 @@ export default {
     {
       title: '<span class="highlight-red">[CVPR 2025]</span> Skip Tuning: Pre-trained Vision-Language Models are Effective and Efficient Adapters Themselves',
       date: 'Dec. 2024',
+      role: 'first',
+      teamSize: 6,
+      myRole: 'First author; led motivation, method, experiments, and figures.',
       category: 'vlm',
       image: new URL('../../assets/publications/skiptuning.png', import.meta.url).href,
       description: 'Parameter-free adaptation method, <span class="highlight-red">+1.04%</span> accuracy with <span class="highlight-red">15x speedup</span> and <span class="highlight-red">6.4x memory efficiency</span>',
@@ -266,6 +291,9 @@ export default {
     {
       title: '<span class="highlight-red">[IJCV 2026]</span> A Closer Look at Conditional Prompt Tuning for Vision-Language Models',
       date: 'Aug. 2024',
+      role: 'second',
+      teamSize: 6,
+      myRole: 'Second author; led method, experiments, and figures.',
       category: 'vlm',
       image: new URL('../../assets/publications/capt.png', import.meta.url).href,
       description: 'Identified critical issues in existing conditional prompt tuning methods, outperformed the state-of-the-art conditional PT methods by <span class="highlight-red">3.49%</span>',
@@ -311,6 +339,9 @@ export default {
     {
       title: '<span class="highlight-red">[CVPR 2024]</span> Decoupled Prompt Tuning',
       date: 'Nov. 2023',
+      role: 'cofirst-second',
+      teamSize: 5,
+      myRole: 'Co-first author (second in order); led motivation, method, experiments, and figures.',
       category: 'vlm',
       image: new URL('../../assets/publications/dept.png', import.meta.url).href,
       description: 'Plug-and-play method providing <span class="highlight-red">+0.67%~2.65%</span> gains across prompt tuning baselines',
