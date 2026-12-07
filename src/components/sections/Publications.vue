@@ -52,12 +52,6 @@
                   <span class="pub-impact__sep" aria-hidden="true">·</span>
                   <b>{{ pub.impact.users }}</b> {{ pub.impact.usersLabel }}
                 </p>
-                <div class="pub-impact__meta">
-                  <a :href="pub.impact.href" target="_blank" rel="noopener noreferrer">
-                    {{ t('publications.impact.usage') }} <span aria-hidden="true">↗</span>
-                  </a>
-                  <span class="pub-impact__note">{{ pub.impact.note }}</span>
-                </div>
               </div>
               <p class="pub-impact__teams">
                 <span>{{ t('publications.impact.usedBy') }}</span> {{ pub.impact.teams }}
@@ -568,32 +562,6 @@ watch(publications, (newPubs) => {
   font-weight: 600;
 }
 
-.pub-impact__meta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: flex-end;
-  gap: 0.2rem 0.7rem;
-  margin-left: auto;
-}
-
-.pub-impact__meta a {
-  color: var(--accent);
-  font-size: 0.72rem;
-  text-decoration: none;
-  white-space: nowrap;
-}
-
-.pub-impact__meta a:hover {
-  text-decoration: underline;
-}
-
-.pub-impact__note {
-  color: var(--ink-mute);
-  font-family: var(--ff-mono);
-  font-size: 0.58rem;
-  letter-spacing: 0.02em;
-}
 
 .pub-body {
   display: flex;
