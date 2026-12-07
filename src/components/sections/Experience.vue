@@ -8,7 +8,7 @@
         class="timeline-item"
       >
         <div class="timeline-marker">
-          <img :src="exp.logo" :alt="exp.organization" class="logo" loading="lazy" decoding="async" />
+          <img :src="exp.logo" :alt="exp.organization" class="logo" :class="{ 'logo--wide': exp.wideLogo }" loading="lazy" decoding="async" />
           <div class="timeline-line" v-if="index < experiences.length - 1"></div>
         </div>
         <div class="timeline-content">
@@ -69,6 +69,7 @@ const experiences = useLocaleData('experience', 'data');
 
 .timeline-marker {
   display: block;
+  width: 104px;
   margin: 0;
   flex-shrink: 0;
   position: static;
@@ -79,6 +80,10 @@ const experiences = useLocaleData('experience', 'data');
   width: 64px;
   padding: 0;
   border-radius: 0;
+}
+
+.logo--wide {
+  width: 104px;
 }
 
 .timeline-line {
@@ -148,8 +153,14 @@ const experiences = useLocaleData('experience', 'data');
     gap: 0.9rem;
     padding: 0.85rem 0;
   }
+  .timeline-marker {
+    width: 76px;
+  }
   .logo {
     width: 44px;
+  }
+  .logo--wide {
+    width: 76px;
   }
   .timeline-content h3 {
     font-size: 0.86rem;

@@ -7,6 +7,7 @@ export default {
       link: 'https://www.baai.ac.cn/',
       date: '2026 - 至今',
       logo: new URL('../../assets/icons/baai.png', import.meta.url).href,
+      wideLogo: true,
       description: '探索 VLA 的高效学习范式，设计具有层次技能标签的大规模双臂多本体机器人数据集',
     },
     {
@@ -15,6 +16,7 @@ export default {
       link: 'https://www.baai.ac.cn/',
       date: '2025 - 2026',
       logo: new URL('../../assets/icons/baai.png', import.meta.url).href,
+      wideLogo: true,
       description: '从事具身智能与视觉-语言-动作模型相关研究',
     },
     {

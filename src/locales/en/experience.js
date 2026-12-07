@@ -7,6 +7,7 @@ export default {
       link: 'https://www.baai.ac.cn/',
       date: '2026 - Present',
       logo: new URL('../../assets/icons/baai.png', import.meta.url).href,
+      wideLogo: true,
       description: 'Exploring efficient learning paradigms of VLA, designing large-scale bimanual dataset with hierarchical skill labels',
     },
     {
@@ -15,6 +16,7 @@ export default {
       link: 'https://www.baai.ac.cn/',
       date: '2025 - 2026',
       logo: new URL('../../assets/icons/baai.png', import.meta.url).href,
+      wideLogo: true,
       description: 'Conducted research on Embodied Intelligence and vision-language-action models',
     },
     {
