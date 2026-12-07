@@ -79,6 +79,10 @@
           <img src="../../assets/icons/google-scholar.svg" alt="Google Scholar" class="contact-icon" />
           <span class="contact-text">{{ t('sections.contact.gs') }}</span>
         </a>
+        <a href="https://orcid.org/0000-0002-3910-6318" target="_blank" rel="noopener noreferrer" class="contact-link" title="ORCID">
+          <img src="../../assets/icons/orcid.svg" alt="ORCID" class="contact-icon" />
+          <span class="contact-text">{{ t('sections.contact.orcid') }}</span>
+        </a>
         <a href="https://dblp.org/pid/132/9517-1" target="_blank" rel="noopener noreferrer" class="contact-link" title="DBLP">
           <img src="../../assets/icons/dblp.svg" alt="DBLP" class="contact-icon" />
           <span class="contact-text">{{ t('sections.contact.dblp') }}</span>

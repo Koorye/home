@@ -19,6 +19,7 @@ export default {
     github: 'GitHub',
     blog: 'Blog',
     gs: 'Google Scholar',
+    orcid: 'ORCID',
     dblp: 'DBLP',
     linkedin: 'LinkedIn',
     cv: 'CV',
