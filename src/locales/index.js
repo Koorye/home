@@ -16,7 +16,9 @@ import enPublications from './en/publications'
 import zhPublications from './zh/publications'
 import enSections from './en/sections'
 import zhSections from './zh/sections'
+import enSelected from './en/selected'
 import enSkills from './en/skills'
+import zhSelected from './zh/selected'
 import zhSkills from './zh/skills'
 
 const messages = {
@@ -29,6 +31,7 @@ const messages = {
     news: enNews,
     publications: enPublications,
     sections: enSections,
+    selected: enSelected,
     skills: enSkills
   },
   zh: {
@@ -40,6 +43,7 @@ const messages = {
     news: zhNews,
     publications: zhPublications,
     sections: zhSections,
+    selected: zhSelected,
     skills: zhSkills
   }
 }

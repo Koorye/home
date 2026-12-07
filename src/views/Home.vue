@@ -9,6 +9,7 @@
         </div>
         <p class="banner-caption" v-html="t('home.banner')"></p>
         <Introduction />
+        <SelectedWork />
         <News />
         <Experience />
         <Publications />
@@ -31,6 +32,7 @@ import { useI18n } from 'vue-i18n';
 // 导入组件
 import Sidebar from '@/components/layout/Sidebar.vue';
 import Introduction from '@/components/sections/Introduction.vue';
+import SelectedWork from '@/components/sections/SelectedWork.vue';
 import Experience from '@/components/sections/Experience.vue';
 import News from '@/components/sections/News.vue';
 import Publications from '@/components/sections/Publications.vue';

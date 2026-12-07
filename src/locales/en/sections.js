@@ -7,8 +7,9 @@ export default {
   },
   nav: [
     { id: 'introduction', title: 'Introduction' },
-    { id: 'experience', title: 'Experience' },
+    { id: 'selected', title: 'Selected Work' },
     { id: 'news', title: 'News' },
+    { id: 'experience', title: 'Experience' },
     { id: 'publications', title: 'Publications' },
     { id: 'awards', title: 'Awards' },
     { id: 'skills', title: 'Skills' },

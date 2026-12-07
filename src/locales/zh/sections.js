@@ -7,8 +7,9 @@ export default {
   },
   nav: [
     { id: 'introduction', title: '个人介绍' },
-    { id: 'experience', title: '教育&工作经历' },
+    { id: 'selected', title: '精选工作' },
     { id: 'news', title: '最新动态' },
+    { id: 'experience', title: '教育&工作经历' },
     { id: 'publications', title: '发表论文' },
     { id: 'awards', title: '获奖情况' },
     { id: 'skills', title: '个人技能' },
