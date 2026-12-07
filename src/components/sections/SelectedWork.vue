@@ -19,6 +19,7 @@
               <span>{{ metric.label }}</span>
             </div>
           </div>
+          <p v-if="work.note" class="work__note">{{ work.note }}</p>
           <div class="work__links">
             <a :href="work.links.project" target="_blank" rel="noopener noreferrer">
               <i class="fas fa-globe" aria-hidden="true"></i> Project
@@ -28,6 +29,9 @@
             </a>
             <a :href="work.links.code" target="_blank" rel="noopener noreferrer">
               <i class="fab fa-github" aria-hidden="true"></i> Code
+            </a>
+            <a v-if="work.links.usage" :href="work.links.usage" target="_blank" rel="noopener noreferrer">
+              <i class="fas fa-chart-line" aria-hidden="true"></i> Usage
             </a>
           </div>
         </div>
@@ -151,6 +155,7 @@ const works = useLocaleData('selected', 'data')
   color: var(--ink);
   font-family: var(--ff-display);
   font-size: 1.05rem;
+  font-variant-numeric: tabular-nums;
   font-weight: 500;
   letter-spacing: -0.02em;
   line-height: 1.25;
@@ -164,6 +169,15 @@ const works = useLocaleData('selected', 'data')
   font-size: 0.6rem;
   letter-spacing: 0.04em;
   text-transform: uppercase;
+}
+
+.work__note {
+  margin: 0.5rem 0 0;
+  color: var(--ink-mute);
+  font-family: var(--ff-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.03em;
+  line-height: 1.5;
 }
 
 .work__links {
