@@ -526,12 +526,10 @@ watch(publications, (newPubs) => {
 }
 
 .pub-impact {
-  margin: 0.1rem 0 0.1rem;
-  padding: 0.7rem 0.8rem 0.65rem;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-  border-left: 2px solid var(--accent);
-  background: var(--surface);
+  margin: 0.35rem 0 0.15rem;
+  padding: 0;
+  border: 0;
+  background: none;
 }
 
 .pub-impact__top {
@@ -550,7 +548,7 @@ watch(publications, (newPubs) => {
 
 .pub-impact__metrics b {
   display: block;
-  color: var(--ink);
+  color: var(--accent);
   font-family: var(--ff-display);
   font-size: 1.22rem;
   font-weight: 500;
