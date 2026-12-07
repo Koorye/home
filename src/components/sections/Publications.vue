@@ -27,8 +27,9 @@
         </div>
 
         <div class="pub-meta-row">
-          <span v-if="pub.authors" class="pub-authors">{{ pub.authors }}</span>
-          <span v-if="pub.teamSize" class="pub-team">{{ pub.teamSize }} {{ t('publications.authors') }}</span>
+          <span v-if="pub.teamSize" class="pub-author-box">
+            {{ pub.teamSize }} {{ t('publications.authors') }}
+          </span>
           <span v-if="pub.role" class="pub-role">{{ roleLabel(pub) }}</span>
           <span v-if="pub.affiliation" class="pub-affil" :title="pub.affiliationFull">
             {{ pub.affiliation }}
@@ -452,10 +453,18 @@ watch(publications, (newPubs) => {
   margin-top: 0.5rem;
 }
 
-.pub-authors {
-  color: var(--ink-soft);
-  font-size: 0.78rem;
-  line-height: 1.45;
+.pub-author-box {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.12rem 0.42rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 2px;
+  color: var(--ink-mute);
+  font-family: var(--ff-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+  white-space: nowrap;
 }
 
 .pub-affil {
@@ -480,19 +489,6 @@ watch(publications, (newPubs) => {
   font-weight: 500;
   letter-spacing: 0.02em;
   line-height: 1.5;
-}
-
-.pub-team {
-  color: var(--ink-mute);
-  font-family: var(--ff-mono);
-  font-size: 0.64rem;
-  letter-spacing: 0.04em;
-}
-
-.pub-team::before {
-  content: '·';
-  margin-right: 0.45rem;
-  color: var(--line-strong);
 }
 
 .publication-content .pub-myrole {
