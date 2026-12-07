@@ -603,6 +603,12 @@ watch(publications, (newPubs) => {
   padding: 1rem 0 0;
 }
 
+@media (min-width: 769px) {
+  .pub-body {
+    align-items: center;
+  }
+}
+
 .publication-image {
   flex: 0 0 300px;
   max-width: 300px;
