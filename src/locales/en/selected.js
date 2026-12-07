@@ -3,17 +3,17 @@ export default {
   data: [
     {
       name: 'HumanCOIN',
-      tagline: 'Used by 30 institutions; 2.24M downloads across HuggingFace and ModelScope.',
+      tagline: '2M+ downloads across HuggingFace and ModelScope.',
       role: 'First author · Project lead',
       image: new URL('../../assets/publications/humancoin.png', import.meta.url).href,
       description:
-        'A 12,500-hour egocentric manipulation dataset with gaze, surface EMG and EEG tiers across 38 scene classes.',
+        'A newly released egocentric manipulation dataset with gaze, surface EMG and EEG tiers.',
       metrics: [
-        { value: '2,013,585', label: 'HuggingFace downloads' },
-        { value: '225,241', label: 'ModelScope downloads' },
-        { value: '30', label: 'institutions' },
+        { value: '2M+', label: 'downloads' },
+        { value: '12,500 h', label: 'egocentric data' },
+        { value: '38', label: 'scene classes' },
       ],
-      note: '2.24M total downloads · Dec 2026',
+      note: 'Released Nov 2026 · HuggingFace + ModelScope',
       links: {
         project: 'https://flagopen.github.io/HumanCOIN/',
         arxiv: 'https://arxiv.org/abs/2611.26434',

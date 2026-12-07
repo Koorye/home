@@ -3,17 +3,17 @@ export default {
   data: [
     {
       name: 'HumanCOIN',
-      tagline: '已被 30 家机构使用；HuggingFace 与 ModelScope 累计下载 224 万次。',
+      tagline: 'HuggingFace 与 ModelScope 累计下载 200 万+ 次。',
       role: '第一作者 · 项目负责人',
       image: new URL('../../assets/publications/humancoin.png', import.meta.url).href,
       description:
-        '覆盖 38 个场景类别、12,500 小时的第一人称操作数据集，包含眼动、表面肌电与脑电三层信号。',
+        '新发布的第一人称操作数据集，包含眼动、表面肌电与脑电三层信号。',
       metrics: [
-        { value: '2,013,585', label: 'HuggingFace 下载' },
-        { value: '225,241', label: 'ModelScope 下载' },
-        { value: '30', label: '家机构' },
+        { value: '200 万+', label: '累计下载' },
+        { value: '12,500 h', label: '第一人称数据' },
+        { value: '38', label: '场景类别' },
       ],
-      note: '累计下载 224 万次 · 2026 年 12 月',
+      note: '2026 年 11 月发布 · HuggingFace + ModelScope',
       links: {
         project: 'https://flagopen.github.io/HumanCOIN/',
         arxiv: 'https://arxiv.org/abs/2611.26434',
