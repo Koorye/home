@@ -47,16 +47,11 @@
             </p>
             <div v-if="pub.impact" class="pub-impact" @click.stop>
               <div class="pub-impact__top">
-                <div class="pub-impact__metrics">
-                  <div>
-                    <b>{{ pub.impact.downloads }}</b>
-                    <span>{{ pub.impact.downloadsLabel }}</span>
-                  </div>
-                  <div>
-                    <b>{{ pub.impact.users }}</b>
-                    <span>{{ pub.impact.usersLabel }}</span>
-                  </div>
-                </div>
+                <p class="pub-impact__line">
+                  <b>{{ pub.impact.downloads }}</b> {{ pub.impact.downloadsLabel }}
+                  <span class="pub-impact__sep" aria-hidden="true">·</span>
+                  <b>{{ pub.impact.users }}</b> {{ pub.impact.usersLabel }}
+                </p>
                 <div class="pub-impact__meta">
                   <a :href="pub.impact.href" target="_blank" rel="noopener noreferrer">
                     {{ t('publications.impact.usage') }} <span aria-hidden="true">↗</span>
@@ -534,36 +529,31 @@ watch(publications, (newPubs) => {
 
 .pub-impact__top {
   display: flex;
-  align-items: flex-start;
+  align-items: baseline;
   justify-content: space-between;
-  gap: 0.6rem 1.2rem;
+  gap: 0.35rem 1.2rem;
   flex-wrap: wrap;
 }
 
-.pub-impact__metrics {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem 1.8rem;
+.pub-impact__line {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.86rem;
+  line-height: 1.55;
 }
 
-.pub-impact__metrics b {
-  display: block;
-  color: var(--accent);
+.pub-impact__line b {
+  color: var(--ink);
   font-family: var(--ff-display);
-  font-size: 1.22rem;
+  font-size: 1rem;
+  font-variant-numeric: tabular-nums;
   font-weight: 500;
-  letter-spacing: -0.025em;
-  line-height: 1.2;
+  letter-spacing: -0.02em;
 }
 
-.pub-impact__metrics span {
-  display: block;
-  margin-top: 0.1rem;
-  color: var(--ink-mute);
-  font-family: var(--ff-mono);
-  font-size: 0.58rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+.pub-impact__sep {
+  margin: 0 0.38rem;
+  color: var(--line-strong);
 }
 
 .pub-impact__teams {
