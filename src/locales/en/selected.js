@@ -22,15 +22,14 @@ export default {
     },
     {
       name: 'RoboCOIN',
-      tagline: 'Used in 82 research works and by 360+ institutions; 99.7M cumulative downloads.',
+      tagline: 'Used by teams at Alibaba Qwen, Samsung, Xiaomi, JD, Shanghai AI Lab, Stanford, UC Berkeley, NVIDIA, and others.',
       role: 'Co-first author (1st) · Project lead',
       image: new URL('../../assets/publications/robocoin.png', import.meta.url).href,
       description:
         'An open bimanual manipulation dataset spanning 15 robot platforms, 421 tasks and 180K+ demonstrations.',
       metrics: [
-        { value: '99.7M', label: 'cumulative downloads' },
-        { value: '82', label: 'research works' },
-        { value: '360+', label: 'institutions' },
+        { value: '100M+', label: 'cumulative downloads' },
+        { value: '80+', label: 'organizations directly use' },
       ],
       note: 'Usage data as of 2026-12-02',
       links: {

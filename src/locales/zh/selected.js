@@ -22,15 +22,14 @@ export default {
     },
     {
       name: 'RoboCOIN',
-      tagline: '已被 82 项研究工作、360+ 家机构使用；累计下载 9,970 万次。',
+      tagline: '已被阿里巴巴 Qwen、三星、小米、京东、上海 AI Lab、Stanford、UC Berkeley、NVIDIA 等团队使用。',
       role: '共同第一作者（第一）· 项目负责人',
       image: new URL('../../assets/publications/robocoin.png', import.meta.url).href,
       description:
         '覆盖 15 个机器人平台、421 个任务、18 万+ 演示数据的开放双臂操作数据集。',
       metrics: [
-        { value: '99.7M', label: '累计下载' },
-        { value: '82', label: '项研究工作' },
-        { value: '360+', label: '家机构' },
+        { value: '100M+', label: '累计下载' },
+        { value: '80+', label: '家机构直接使用' },
       ],
       note: '使用数据截至 2026-12-02',
       links: {

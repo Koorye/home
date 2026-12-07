@@ -13,7 +13,7 @@
           </h3>
           <p class="work__tagline">{{ work.tagline }}</p>
           <p class="work__desc">{{ work.description }}</p>
-          <div class="work__metrics">
+          <div class="work__metrics" :class="{ 'work__metrics--two': work.metrics.length === 2 }">
             <div v-for="metric in work.metrics" :key="metric.label" class="work__metric">
               <b>{{ metric.value }}</b>
               <span>{{ metric.label }}</span>
@@ -148,6 +148,10 @@ const works = useLocaleData('selected', 'data')
   margin-top: 0.85rem;
   padding-top: 0.65rem;
   border-top: 1px solid var(--line);
+}
+
+.work__metrics--two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .work__metric b {
