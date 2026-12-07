@@ -26,9 +26,13 @@
           <span class="pub-date">{{ pub.date }}</span>
         </div>
 
-        <div v-if="pub.role" class="pub-roleline">
-          <span class="pub-role">{{ roleLabel(pub) }}</span>
+        <div class="pub-meta-row">
+          <span v-if="pub.authors" class="pub-authors">{{ pub.authors }}</span>
           <span v-if="pub.teamSize" class="pub-team">{{ pub.teamSize }} {{ t('publications.authors') }}</span>
+          <span v-if="pub.role" class="pub-role">{{ roleLabel(pub) }}</span>
+          <span v-if="pub.affiliation" class="pub-affil" :title="pub.affiliationFull">
+            {{ pub.affiliation }}
+          </span>
         </div>
 
         <div class="pub-body">
@@ -440,12 +444,28 @@ watch(publications, (newPubs) => {
   line-height: 1.55;
 }
 
-.pub-roleline {
+.pub-meta-row {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.42rem 0.7rem;
   margin-top: 0.5rem;
+}
+
+.pub-authors {
+  color: var(--ink-soft);
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+.pub-affil {
+  margin-left: auto;
+  color: var(--ink-mute);
+  font-family: var(--ff-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  white-space: nowrap;
 }
 
 .pub-role {
