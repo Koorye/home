@@ -68,7 +68,9 @@ const experiences = useLocaleData('experience', 'data');
 }
 
 .timeline-marker {
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 104px;
   margin: 0;
   flex-shrink: 0;
