@@ -9,6 +9,9 @@ export default {
       logo: new URL('../../assets/icons/baai.png', import.meta.url).href,
       wideLogo: true,
       description: '探索 VLA 的高效学习范式，设计具有层次技能标签的大规模双臂多本体机器人数据集',
+      details: [
+        { label: '项目负责人', text: 'HumanCOIN（51 位作者）；RoboCOIN（84 位作者）' }
+      ],
     },
     {
       title: '研究实习生',
@@ -18,6 +21,9 @@ export default {
       logo: new URL('../../assets/icons/baai.png', import.meta.url).href,
       wideLogo: true,
       description: '从事具身智能与视觉-语言-动作模型相关研究',
+      details: [
+        { label: '项目负责人', text: 'RoboCOIN（84 位作者）' }
+      ],
     },
     {
       title: '计算机科学与技术硕士',
@@ -27,6 +33,7 @@ export default {
       logo: new URL('../../assets/icons/uestc.png', import.meta.url).href,
       description: '',
       details: [
+        { label: '论文发表', text: '第一/共同第一作者：PCD (ICLR 2026)、InSpire (ICRA 2026)、Skip Tuning (CVPR 2025)、DePT (CVPR 2024)；第二作者：CaPT (IJCV 2026)' },
         { label: '学业排名', text: '6/454 (Top 1.3%)' },
         { label: '研究方向', text: '具身智能，视觉-语言模型' },
         { label: '获奖情况', text: '国家奖学金 (2024)，四川省优秀毕业生 (2025)' }

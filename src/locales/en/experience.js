@@ -9,6 +9,9 @@ export default {
       logo: new URL('../../assets/icons/baai.png', import.meta.url).href,
       wideLogo: true,
       description: 'Exploring efficient learning paradigms of VLA, designing large-scale bimanual dataset with hierarchical skill labels',
+      details: [
+        { label: 'Project lead', text: 'HumanCOIN (51 authors); RoboCOIN (84 authors)' }
+      ],
     },
     {
       title: 'Research Intern',
@@ -18,6 +21,9 @@ export default {
       logo: new URL('../../assets/icons/baai.png', import.meta.url).href,
       wideLogo: true,
       description: 'Conducted research on Embodied Intelligence and vision-language-action models',
+      details: [
+        { label: 'Project lead', text: 'RoboCOIN (84 authors)' }
+      ],
     },
     {
       title: 'Master of Computer Science and Technology',
@@ -27,6 +33,7 @@ export default {
       logo: new URL('../../assets/icons/uestc.png', import.meta.url).href,
       description: '',
       details: [
+        { label: 'Publications', text: 'First/co-first author: PCD (ICLR 2026), InSpire (ICRA 2026), Skip Tuning (CVPR 2025), DePT (CVPR 2024); second author: CaPT (IJCV 2026)' },
         { label: 'Rank', text: '6/454 (Top 1.3%)' },
         { label: 'Research Focus', text: 'Embodied Intelligence, Vision-Language Models' },
         { label: 'Award', text: 'National Scholarship (2024), Outstanding Graduate of Sichuan Province (2025)' }
