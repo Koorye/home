@@ -526,8 +526,10 @@ watch(publications, (newPubs) => {
 .pub-impact {
   margin: 0.1rem 0 0.1rem;
   padding: 0.7rem 0.8rem 0.65rem;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
   border-left: 2px solid var(--accent);
-  background: var(--accent-soft);
+  background: var(--surface);
 }
 
 .pub-impact__metrics {
