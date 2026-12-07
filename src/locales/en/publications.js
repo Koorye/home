@@ -13,6 +13,10 @@ export default {
   'authors': 'authors',
   'myRole': 'My role',
   'note': 'Official author order follows the published papers; * marks equal contribution.',
+  'impact': {
+    'usedBy': 'Used by teams at',
+    'usage': 'Usage'
+  },
   'title': 'Publications',
   'buttons': {
     'project': 'Project',
@@ -87,11 +91,20 @@ export default {
       role: 'cofirst-lead',
       teamSize: 84,
       myRole: 'Co-first author (first in order) and project lead; led the project end to end.',
+      impact: {
+        downloads: '100M+',
+        downloadsLabel: 'cumulative downloads',
+        users: '80+',
+        usersLabel: 'institutions directly use RoboCOIN',
+        teams: 'Alibaba Qwen, Samsung, Xiaomi, JD, Shanghai AI Lab, Stanford, UC Berkeley, NVIDIA',
+        note: 'Usage data as of 2026-12-02',
+        href: 'https://flagopen.github.io/RoboCOIN/#usage',
+      },
       affiliation: 'BAAI, UESTC',
       affiliationFull: 'Beijing Academy of Artificial Intelligence; University of Electronic Science and Technology of China',
       category: 'robotics',
       image: new URL('../../assets/publications/robocoin.png', import.meta.url).href,
-      description: 'Open-sourced large-scale bimanual robotic dataset with <span class="highlight-red">15 robotic platforms</span> and <span class="highlight-red">180K+ demonstrations</span>, built with <span class="highlight-red">20 institutions</span>; used by <span class="highlight-red">360+</span> institutions, with over <span class="highlight-red">100,000,000</span> cumulative downloads across our released datasets, serving as training data for models such as <span class="highlight-red">Alibaba Qwen-RobotManip</span>, <span class="highlight-red">DAMO RynnValue</span>, <span class="highlight-red">Alibaba Cloud PAIWorld</span>, and <span class="highlight-red">PKU LDA-1B</span>',
+      description: 'Open-sourced large-scale bimanual robotic dataset with <span class="highlight-red">15 robotic platforms</span>, <span class="highlight-red">180K+ demonstrations</span>, <span class="highlight-red">421 tasks</span>, built with <span class="highlight-red">20 institutions</span>.',
       tags: ['Robotics', 'Dataset'],
       links: {
         project: 'https://flagopen.github.io/RoboCOIN/',

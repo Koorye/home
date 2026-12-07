@@ -45,6 +45,27 @@
             <p v-if="pub.myRole" class="pub-myrole">
               <strong>{{ t('publications.myRole') }}</strong> {{ pub.myRole }}
             </p>
+            <div v-if="pub.impact" class="pub-impact" @click.stop>
+              <div class="pub-impact__metrics">
+                <div>
+                  <b>{{ pub.impact.downloads }}</b>
+                  <span>{{ pub.impact.downloadsLabel }}</span>
+                </div>
+                <div>
+                  <b>{{ pub.impact.users }}</b>
+                  <span>{{ pub.impact.usersLabel }}</span>
+                </div>
+              </div>
+              <p class="pub-impact__teams">
+                <span>{{ t('publications.impact.usedBy') }}</span> {{ pub.impact.teams }}
+              </p>
+              <div class="pub-impact__foot">
+                <a :href="pub.impact.href" target="_blank" rel="noopener noreferrer">
+                  {{ t('publications.impact.usage') }} <span aria-hidden="true">↗</span>
+                </a>
+                <span class="pub-impact__note">{{ pub.impact.note }}</span>
+              </div>
+            </div>
             <div class="pub-tags">
               <span v-for="tag in pub.tags" :key="tag" class="keyword-tag">{{ tag }}</span>
             </div>
@@ -500,6 +521,77 @@ watch(publications, (newPubs) => {
 .pub-myrole strong {
   color: var(--ink);
   font-weight: 600;
+}
+
+.pub-impact {
+  margin: 0.1rem 0 0.1rem;
+  padding: 0.7rem 0.8rem 0.65rem;
+  border-left: 2px solid var(--accent);
+  background: var(--accent-soft);
+}
+
+.pub-impact__metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.8rem;
+}
+
+.pub-impact__metrics b {
+  display: block;
+  color: var(--ink);
+  font-family: var(--ff-display);
+  font-size: 1.22rem;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
+
+.pub-impact__metrics span {
+  display: block;
+  margin-top: 0.1rem;
+  color: var(--ink-mute);
+  font-family: var(--ff-mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.pub-impact__teams {
+  margin: 0.55rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.77rem;
+  line-height: 1.5;
+}
+
+.pub-impact__teams span {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.pub-impact__foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 0.8rem;
+  margin-top: 0.45rem;
+}
+
+.pub-impact__foot a {
+  color: var(--accent);
+  font-size: 0.72rem;
+  text-decoration: none;
+}
+
+.pub-impact__foot a:hover {
+  text-decoration: underline;
+}
+
+.pub-impact__note {
+  color: var(--ink-mute);
+  font-family: var(--ff-mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.02em;
 }
 
 .pub-body {

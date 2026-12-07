@@ -13,6 +13,10 @@ export default {
   'authors': '位作者',
   'myRole': '我的贡献',
   'note': '作者顺序以正式论文为准；* 表示共同第一作者。',
+  'impact': {
+    'usedBy': '使用团队包括',
+    'usage': '使用情况'
+  },
   'title': '发表论文',
   'buttons': {
     'project': '项目主页',
@@ -87,11 +91,20 @@ export default {
       role: 'cofirst-lead',
       teamSize: 84,
       myRole: '共同第一作者（排序第一）与项目负责人，负责项目整体推进。',
+      impact: {
+        downloads: '100M+',
+        downloadsLabel: '累计下载',
+        users: '80+',
+        usersLabel: '家机构直接使用',
+        teams: '阿里巴巴 Qwen、三星、小米、京东、上海 AI Lab、Stanford、UC Berkeley、NVIDIA',
+        note: '使用数据截至 2026-12-02',
+        href: 'https://flagopen.github.io/RoboCOIN/#usage',
+      },
       affiliation: 'BAAI, UESTC',
       affiliationFull: 'Beijing Academy of Artificial Intelligence; University of Electronic Science and Technology of China',
       category: 'robotics',
       image: new URL('../../assets/publications/robocoin.png', import.meta.url).href,
-      description: '开源大规模双手操作机器人数据集，包含 <span class="highlight-red">15 个机器人平台</span> 与 <span class="highlight-red">18 万+ 演示数据</span>，联合 <span class="highlight-red">20 家机构</span> 共同构建；已被 <span class="highlight-red">360+</span> 家机构使用，发布的数据集累计下载量超 <span class="highlight-red">1 亿</span> 次，并作为<span class="highlight-red">阿里 Qwen-RobotManip</span>、<span class="highlight-red">达摩院 RynnValue</span>、<span class="highlight-red">阿里云 PAIWorld</span>、<span class="highlight-red">北大 LDA-1B</span> 等模型的训练集',
+      description: '开源大规模双手操作机器人数据集，包含 <span class="highlight-red">15 个机器人平台</span>、<span class="highlight-red">18 万+ 演示数据</span>、<span class="highlight-red">421 个任务</span>，联合 <span class="highlight-red">20 家机构</span> 共同构建。',
       tags: ['机器人学', '数据集'],
       links: {
         project: 'https://flagopen.github.io/RoboCOIN/',
