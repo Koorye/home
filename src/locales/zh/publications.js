@@ -14,7 +14,8 @@ export default {
   'myRole': '我的贡献',
   'note': '作者顺序以正式论文为准；* 表示共同第一作者。',
   'impact': {
-    'usedBy': '使用团队包括',
+    'usedBy': '已被采用于',
+    'andMore': '等 60+ 家机构',
     'usage': '使用情况'
   },
   'title': '发表论文',
@@ -96,7 +97,20 @@ export default {
         downloadsLabel: '累计下载',
         users: '80+',
         usersLabel: '家机构直接使用',
-        teams: '阿里巴巴 Qwen、三星、小米、京东、上海 AI Lab、Stanford、UC Berkeley、NVIDIA',
+                teams: [
+          { work: 'Qwen-RobotManip', org: '阿里巴巴' },
+          { work: 'H-VLA', org: '三星' },
+          { work: 'CHAMP', org: '中科院自动化所' },
+          { work: 'One Policy, Many Embodiments', org: '小米' },
+          { work: 'LDA-1B', org: '北京大学' },
+          { work: 'OpenWAM', org: 'Stanford' },
+          { work: 'Video Prediction Policy 2', org: 'UC Berkeley' },
+          { work: 'ThinkWorld', org: 'NVIDIA' },
+          { work: 'RxBrain', org: '腾讯' },
+          { work: 'ViewDreamer', org: 'Meta AI' },
+          { work: 'World Value Models', org: '字节跳动' },
+          { work: 'VERDI', org: '清华大学' }
+        ],
         note: '使用数据截至 2026-12-02',
         href: 'https://flagopen.github.io/RoboCOIN/#usage',
       },
@@ -104,7 +118,7 @@ export default {
       affiliationFull: 'Beijing Academy of Artificial Intelligence; University of Electronic Science and Technology of China',
       category: 'robotics',
       image: new URL('../../assets/publications/robocoin.png', import.meta.url).href,
-      description: '开源大规模双手操作机器人数据集，包含 <span class="highlight-red">15 个机器人平台</span>、<span class="highlight-red">18 万+ 演示数据</span>、<span class="highlight-red">421 个任务</span>，联合 <span class="highlight-red">20 家机构</span> 共同构建。',
+      description: '开源大规模双手操作机器人数据集，包含 <span class="highlight-red">15 个机器人平台</span>、<span class="highlight-red">18 万+ 演示数据</span>、<span class="highlight-red">421 个任务</span>，联合 <span class="highlight-red">25 家机构</span> 共同构建。',
       tags: ['机器人学', '数据集'],
       links: {
         project: 'https://flagopen.github.io/RoboCOIN/',

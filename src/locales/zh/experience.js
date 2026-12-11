@@ -10,7 +10,7 @@ export default {
       wideLogo: true,
       description: '探索 VLA 的高效学习范式，设计具有层次技能标签的大规模双臂多本体机器人数据集',
       details: [
-        { label: '项目负责人', text: 'HumanCOIN（51 位作者）；RoboCOIN（84 位作者）' }
+        { label: '项目负责人', text: 'HumanCOIN（30 家机构联合建设）；RoboCOIN（25 家机构联合建设）' }
       ],
     },
     {
@@ -22,7 +22,7 @@ export default {
       wideLogo: true,
       description: '从事具身智能与视觉-语言-动作模型相关研究',
       details: [
-        { label: '项目负责人', text: 'RoboCOIN（84 位作者）' }
+        { label: '项目负责人', text: 'RoboCOIN（25 家机构联合建设）' }
       ],
     },
     {

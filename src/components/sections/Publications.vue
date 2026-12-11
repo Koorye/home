@@ -27,10 +27,12 @@
         </div>
 
         <div class="pub-meta-row">
-          <span v-if="pub.teamSize" class="pub-author-box">
+          <span v-if="pub.role" class="pub-role">
+            {{ roleLabel(pub) }}<span v-if="showTeamSize(pub)" class="pub-role__count">{{ pub.teamSize }} {{ t('publications.authors') }}</span>
+          </span>
+          <span v-else-if="pub.teamSize" class="pub-author-box">
             {{ pub.teamSize }} {{ t('publications.authors') }}
           </span>
-          <span v-if="pub.role" class="pub-role">{{ roleLabel(pub) }}</span>
           <span v-if="pub.affiliation" class="pub-affil" :title="pub.affiliationFull">
             {{ pub.affiliation }}
           </span>
@@ -54,7 +56,16 @@
                 </p>
               </div>
               <p class="pub-impact__teams">
-                <span>{{ t('publications.impact.usedBy') }}</span> {{ pub.impact.teams }}
+                <span class="pub-impact__label">{{ t('publications.impact.usedBy') }}</span>
+                <span
+                  v-for="item in pub.impact.teams"
+                  :key="item.work"
+                  class="pub-impact__item"
+                >
+                  <span class="pub-impact__work">{{ item.work }}</span>
+                  <span class="pub-impact__org">({{ item.org }})</span>
+                </span>
+                <span class="pub-impact__more">{{ t('publications.impact.andMore') }}</span>
               </p>
             </div>
             <div class="pub-tags">
@@ -265,6 +276,12 @@ const togglePublication = async (index) => {
 const stripHtml = (html) => String(html).replace(/<[^>]*>/g, '');
 const pubTypeLabel = (pub) => t(`publications.types.${pub.category === 'vlm' ? 'vlm' : 'robotics'}`);
 const roleLabel = (pub) => t(`publications.roles.${pub.role}`);
+
+// The author count earns a slot only when the collaboration is the point
+// (HumanCOIN, RoboCOIN). For a five-author paper it restates the role, so it
+// rides inside the role chip or drops out.
+const BIG_TEAM = 10;
+const showTeamSize = (pub) => Boolean(pub.teamSize) && pub.teamSize >= BIG_TEAM;
 const getArxivId = (pub) => pub?.links?.arxiv?.split('/').pop() || '';
 const getBibtex = (pub) => bibtexEntries[getArxivId(pub)] || '';
 
@@ -503,6 +520,14 @@ watch(publications, (newPubs) => {
   line-height: 1.5;
 }
 
+.pub-role__count {
+  margin-left: 0.5em;
+  padding-left: 0.55em;
+  border-left: 1px solid currentColor;
+  font-weight: 400;
+  opacity: 0.55;
+}
+
 .publication-content .pub-myrole {
   color: var(--ink-soft);
   font-size: 0.88rem;
@@ -550,16 +575,44 @@ watch(publications, (newPubs) => {
   color: var(--line-strong);
 }
 
-.pub-impact__teams {
-  margin: 0.55rem 0 0;
+/* Qualified with .publication-content so the card's paragraph size does not
+   win the cascade — this row is denser than body copy. */
+.publication-content p.pub-impact__teams {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.1rem 0.95rem;
+  margin: 0.5rem 0 0;
   color: var(--ink-soft);
-  font-size: 0.77rem;
+  font-size: 0.78rem;
   line-height: 1.5;
 }
 
-.pub-impact__teams span {
+.pub-impact__teams .pub-impact__label {
   color: var(--ink);
   font-weight: 600;
+  margin-right: 0.2em;
+}
+
+.pub-impact__item {
+  white-space: nowrap;
+}
+
+.pub-impact__teams .pub-impact__label {
+  flex: 0 0 auto;
+}
+
+.pub-impact__more {
+  color: var(--ink-mute);
+}
+
+.pub-impact__work {
+  color: var(--ink-soft);
+}
+
+.pub-impact__org {
+  margin-left: 0.25em;
+  color: var(--ink-mute);
 }
 
 

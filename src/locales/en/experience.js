@@ -10,7 +10,7 @@ export default {
       wideLogo: true,
       description: 'Exploring efficient learning paradigms of VLA, designing large-scale bimanual dataset with hierarchical skill labels',
       details: [
-        { label: 'Project lead', text: 'HumanCOIN (51 authors); RoboCOIN (84 authors)' }
+        { label: 'Project lead', text: 'HumanCOIN (30 collaborating institutions); RoboCOIN (25 collaborating institutions)' }
       ],
     },
     {
@@ -22,7 +22,7 @@ export default {
       wideLogo: true,
       description: 'Conducted research on Embodied Intelligence and vision-language-action models',
       details: [
-        { label: 'Project lead', text: 'RoboCOIN (84 authors)' }
+        { label: 'Project lead', text: 'RoboCOIN (25 collaborating institutions)' }
       ],
     },
     {
