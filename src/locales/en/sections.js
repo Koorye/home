@@ -10,6 +10,7 @@ export default {
     { id: 'news', title: 'News' },
     { id: 'experience', title: 'Experience' },
     { id: 'publications', title: 'Publications' },
+    { id: 'service', title: 'Academic Service' },
     { id: 'awards', title: 'Awards' },
     { id: 'skills', title: 'Skills' },
     { id: 'gallery', title: 'Gallery' },

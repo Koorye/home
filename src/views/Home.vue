@@ -12,6 +12,7 @@
         <News />
         <Experience />
         <Publications />
+        <Service />
         <Awards />
         <Skills />
         <Gallery />
@@ -34,6 +35,7 @@ import Introduction from '@/components/sections/Introduction.vue';
 import Experience from '@/components/sections/Experience.vue';
 import News from '@/components/sections/News.vue';
 import Publications from '@/components/sections/Publications.vue';
+import Service from '@/components/sections/Service.vue';
 import Awards from '@/components/sections/Awards.vue';
 import Skills from '@/components/sections/Skills.vue';
 import Gallery from '@/components/sections/Gallery.vue';

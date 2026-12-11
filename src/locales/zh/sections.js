@@ -10,6 +10,7 @@ export default {
     { id: 'news', title: '最新动态' },
     { id: 'experience', title: '教育&工作经历' },
     { id: 'publications', title: '发表论文' },
+    { id: 'service', title: '学术服务' },
     { id: 'awards', title: '获奖情况' },
     { id: 'skills', title: '个人技能' },
     { id: 'gallery', title: '画廊' },

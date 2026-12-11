@@ -227,3 +227,11 @@ html[data-theme='dark'] .logo,
 html[data-theme='dark'] .media-icon {
   filter: brightness(1.25);
 }
+
+/* Conference marks are produced for white paper; keep a paper chip under
+   them on the night ground so the dark wordmarks stay legible. */
+html[data-theme='dark'] .service-plate {
+  background: #f4f7f9;
+  padding: 0.5rem 0.7rem;
+  align-self: flex-start;
+}

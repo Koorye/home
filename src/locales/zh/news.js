@@ -60,6 +60,10 @@ export default {
   ],
   'data': [
     {
+      date: '2026年12月',
+      content: '受邀担任 <span class="highlight-red">RSS 2027</span>（Robotics: Science and Systems）审稿人！'
+    },
+    {
       date: '2026年11月',
       content: '我们的 <span class="highlight-red">HumanCOIN</span> 数据集正式发布！'
     },

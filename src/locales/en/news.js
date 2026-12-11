@@ -60,6 +60,10 @@ export default {
   ],
   'data': [
     {
+      date: 'Dec. 2026',
+      content: 'I have been invited to review for <span class="highlight-red">RSS 2027</span> (Robotics: Science and Systems)!'
+    },
+    {
       date: 'Nov. 2026',
       content: 'Our <span class="highlight-red">HumanCOIN</span> dataset is now released!'
     },
