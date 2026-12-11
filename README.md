@@ -1,39 +1,84 @@
-# Academic Homepage
+# Shihan Wu — Academic Homepage
 
-This repository is used for deployment.
-If you want to set up your own academic homepage based on this template, please visit my [academic template repository](https://github.com/Koorye/academic-homepage-vue-template).
+Personal academic homepage: research, publications, academic service, and awards.
 
-## Recommended IDE Setup
+**Live site:** <https://koorye.github.io/home/>
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## What's on the page
 
-## Recommended Browser Setup
+| Section | Content |
+| --- | --- |
+| Introduction | Position, research directions, publication and dataset summary |
+| News | Media coverage of our work, plus a dated timeline of milestones |
+| Experience | BAAI and UESTC, with per-role highlights |
+| Publications | Expandable cards: figures, abstract, role, impact figures, links, BibTeX |
+| Academic Service | Conference and journal reviewer roles, with venue marks |
+| Awards, Skills, Gallery | Scholarships and honours, technical skills, activity photos |
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) 
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+The page is fully bilingual (EN / 中文) and has a light and a dark theme; both are
+persisted across visits.
 
-## Customize configuration
+## Stack
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+- **Vue 3** with `<script setup>`, no UI framework — all styling is hand-written CSS
+  built on design tokens in [`src/assets/styles/global.css`](src/assets/styles/global.css)
+- **Vite 7** for dev server and builds
+- **vue-i18n** for the EN/ZH split, **vue-router** for the single-page route
+- **gh-pages** for publishing
 
-## Project Setup
+## Content lives in the locale files
+
+Every string on the site is in `src/locales/{en,zh}/`, one file per section
+(`introduction.js`, `news.js`, `publications.js`, `service.js`, …). The two language
+folders mirror each other — edit both, or the language toggle will fall back to English.
+
+**Adding a section** takes three edits:
+
+1. Create the component under `src/components/sections/`.
+2. Import and place it in [`src/views/Home.vue`](src/views/Home.vue).
+3. Add an entry to the `nav` array in `src/locales/{en,zh}/sections.js`.
+
+The sidebar table of contents and the scroll-spy both read that `nav` array, so no
+other wiring is needed.
+
+**Adding a publication** means one object in `src/locales/{en,zh}/publications.js`:
+`title`, `date`, `role`, `authors`/`teamSize`, `description`, `tags`, `links`, and an
+optional `impact` block (downloads, users, downstream works) and `abstract`.
+
+## Development
+
+Node `^20.19.0 || >=22.12.0` (see `engines` in `package.json`).
 
 ```sh
 npm install
+npm run dev      # http://localhost:5173
+npm run preview  # serve the production build locally
+npm run build    # → dist/
 ```
 
-### Compile and Hot-Reload for Development
+## Deployment
 
 ```sh
-npm run dev
+npm run deploy   # vite build && gh-pages -d dist
 ```
 
-### Compile and Minify for Production
+The built `dist/` is pushed to the `gh-pages` branch, which GitHub Pages serves at
+<https://koorye.github.io/home/>. The `main` branch holds the source.
 
-```sh
-npm run build
-```
+`vite.config.js` sets `base` to `/home/` for builds and `/` for the dev server: the
+Pages site is served from a `/home/` subpath, while the dev server's filesystem paths
+would otherwise collide with it.
+
+## Assets
+
+- `src/assets/venues/` — conference and journal marks, taken from the official sites
+  (`neurips.cc`, `iclr.cc`, `roboticsconference.org`, `bmvc2026.bmva.org`) and the IEEE
+  master brand. NeurIPS's lockup was given a `viewBox` so it scales; the RSS and BMVC
+  artwork was cropped to drop the year baked into it. These are used nominatively, to
+  state which venues I have reviewed for.
+- `src/assets/publications/` — per-paper figures and card thumbnails
+- `public/` — résumé PDFs, favicon, and the Open Graph cover
+
+## Credits
+
+Started from [academic-homepage-vue-template](https://github.com/Koorye/academic-homepage-vue-template).
