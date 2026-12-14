@@ -61,6 +61,10 @@ export default {
   'data': [
     {
       date: '2026年12月',
+      content: '我的论文引用量突破 <span class="highlight-red">400</span>！'
+    },
+    {
+      date: '2026年12月',
       content: '受邀担任 <span class="highlight-red">RSS 2027</span>（Robotics: Science and Systems）审稿人！'
     },
     {
